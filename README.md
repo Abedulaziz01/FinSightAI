@@ -1,33 +1,21 @@
-# 🚀 FinSightAI: Time Series Forecasting for Portfolio Management Optimization
+🚀 FinSightAI: Forecasting Financial Markets for Smarter Portfolio Decisions
 
-> **AI-Powered Market Insights** – Harness time series forecasting and portfolio optimization to transform raw financial data into actionable investment strategies.
----
+📌 Project Summary
+FinSightAI is the official submission for the GMF Investments Challenge, focused on leveraging time series forecasting and portfolio optimization to enhance investment decision-making. This end-to-end solution includes:
 
-## 📌 Project Overview
+1.       Data Preparation & EDA – Cleaning and exploring historical financial datasets
+2.       Forecasting Techniques – Implementing ARIMA, SARIMA, and LSTM models
+3.       Trend Projection – Generating 6–12 month forecasts with confidence intervals
+4.       Portfolio Strategy – Applying Modern Portfolio Theory (MPT) to optimize risk-return balance
+5.       Performance Validation – Backtesting against market benchmarks to assess strategy effectiveness
 
-**FinSightAI** is the official repository for the GMF Investments challenge on **time series forecasting** and **portfolio optimization**.
-The project covers the **end-to-end process**:
-
-1. **Data Preprocessing & EDA** – Clean and analyze historical financial data.
-2. **Forecasting Models** – ARIMA, SARIMA, and LSTM.
-3. **Market Trend Prediction** – 6–12 month forecasts with uncertainty intervals.
-4. **Portfolio Optimization** – Modern Portfolio Theory (MPT) to balance risk and return.
-5. **Backtesting** – Compare against benchmarks to validate strategy performance.
-
----
-
-## 🎯 Business Objective
-
-**Guide Me in Finance (GMF) Investments** aims to optimize client portfolios using **data-driven insights**. This project uses historical data for:
-
-* **TSLA** – High-growth, high-volatility stock.
-* **BND** – Stable U.S. bond ETF.
-* **SPY** – Broad U.S. market exposure ETF.
-
-📅 **Date Range**: **July 1, 2015 → July 31, 2025**
-📊 **Data Source**: [Yahoo Finance via `yfinance`](https://pypi.org/project/yfinance/)
-
----
+🎯 Business Goal
+Guide Me in Finance (GMF) Investments seeks to empower portfolio managers with data-driven insights for smarter asset allocation. This project analyzes historical trends for:
+• TSLA – High-growth, high-volatility equity
+• BND – U.S. bond ETF offering portfolio stability
+• SPY – Broad exposure to the U.S. equity market
+📅 Analysis Period: July 1, 2015 – July 31, 2025
+📊 Data Source: Yahoo Finance via
 
 ## 📂 Repository Structure
 
@@ -56,69 +44,12 @@ FinSightAI/
 
 ---
 
-## 🛠 Setup Instructions
-
-1️⃣ **Clone the repository**
-
-```bash
-git clone https://github.com/yourusername/FinSightAI.git
-cd FinSightAI
-```
-
-2️⃣ **Create and activate a virtual environment**
-
-```bash
-python -m venv venv
-source venv/bin/activate   # Mac/Linux
-venv\Scripts\activate      # Windows
-```
-
-3️⃣ **Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-4️⃣ **Run data fetching script**
-
-```bash
-python scripts/fetch_data.py
-```
-
----
-
 ## 📊 Key Features
 
-* **ARIMA / SARIMA** – Classical time series models for forecasting.
-* **LSTM** – Deep learning for sequential data prediction.
-* **Volatility Analysis** – Rolling statistics & Value at Risk (VaR).
-* **Efficient Frontier** – Portfolio optimization with `PyPortfolioOpt`.
-* **Backtesting** – Strategy validation against benchmarks.
+- **ARIMA / SARIMA** – Classical time series models for forecasting.
+- **LSTM** – Deep learning for sequential data prediction.
+- **Volatility Analysis** – Rolling statistics & Value at Risk (VaR).
+- **Efficient Frontier** – Portfolio optimization with `PyPortfolioOpt`.
+- **Backtesting** – Strategy validation against benchmarks.
 
 ---
-
-## 📚 References
-
-**Time Series**
-
-* [ARIMA in Python – DataCamp](https://www.datacamp.com/tutorial/arima)
-* [Machine Learning Mastery: ARIMA](https://machinelearningmastery.com/arima-for-time-series-forecasting-with-python/)
-
-**Portfolio Optimization**
-
-* [PyPortfolioOpt GitHub](https://github.com/robertmartin8/PyPortfolioOpt)
-* [Portfolio Optimization in Python – AV](https://www.analyticsvidhya.com/blog/2021/04/portfolio-optimization-using-mpt-in-python/)
-
-**Finance Theory**
-
-* [Efficient Market Hypothesis – Investopedia](https://www.investopedia.com/terms/e/efficientmarkethypothesis.asp)
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** – feel free to use, modify, and distribute with attribution.
-
----
-
-💡 *"Turning data into decisions, and forecasts into financial edge."*
